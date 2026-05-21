@@ -1,5 +1,5 @@
 # Olá! Me chamo Lucas Campelo 👋
-Tenho 21 anos e sou estudante de Ciência da Computação na UFSJ.<br>- 💻 Desenvolvedor Web<br>- 🎨 Designer de Interfaces UI/UX<<br>- 🚀 Sempre aprendendo novas tecnologias
+Tenho 21 anos e sou estudante de Ciência da Computação na UFSJ.<br>- 💻 Desenvolvedor Web<br>- 🎨 Designer de Interfaces UI/UX<br>- 🚀 Sempre aprendendo novas tecnologias
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lucaz.campelo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/-lucascampelo) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/lucascampelo8) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lucascampelo814@gmail.com) 
